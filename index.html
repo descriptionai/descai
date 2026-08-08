@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>안녕 시작해 볼까</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #fafafa 0%, #f0f0f0 50%, #e6e6e6 100%);
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      animation: fadeInUp 1.2s ease-out both;
+    }
+
+    .nike-logo {
+      width: 220px;
+      height: auto;
+      display: block;
+      margin: 0 auto 36px;
+      transition: transform 0.4s ease;
+    }
+
+    .nike-logo:hover {
+      transform: scale(1.08) rotate(-3deg);
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      color: #1a1a1a;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+    }
+
+    .just-do-it {
+      font-size: 1.1rem;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: #888;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(24px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nike-logo {
+        width: 160px;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img
+      class="nike-logo"
+      src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg"
+      alt="Nike Just Do It 로고"
+    />
+    <h1>안녕 시작해 볼까</h1>
+    <p class="just-do-it">Just Do It.</p>
+  </div>
+</body>
+</html>
